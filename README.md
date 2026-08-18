@@ -46,7 +46,3 @@ The analysis file [`Zepto_SQL_data_analysis.sql`](./Zepto_SQL_data_analysis.sql)
 
 ---
 
-## 🚀 How to Run This Project
-1. Clone the repo  
-   ```bash
-   git clone https://github.com/ritsvisualz/zepto-sql-analysis.git
